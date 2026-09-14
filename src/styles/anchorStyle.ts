@@ -6,15 +6,21 @@ export const useStyle = createUseStyles(() => ({
   },
   slider: {
     position: "fixed",
-    top: "0",
+    top: 0,
     right: "2rem",
     display: "flex",
-    jestifyContent: "center",
+    justifyContent: "center",
     alignItems: "center",
     flexDirection: "column",
-    transform: "translateY(-50%)",
+    zIndex: 10,
+    willChange: "transform",
+    cursor: "pointer",
+    "@media (max-width: 768px)": {
+      right: "1rem",
+    },
   },
   chain: {
     transform: "rotate(135deg)",
   },
 }));
+
